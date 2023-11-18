@@ -1,7 +1,8 @@
 # Deployment
 
-Write about what deployment services you researched and how you deployed your web application.
+Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
 
-* What deployment services did you look at how did you decide what deployment service to use?
-* What did you need to set-up or configurate to get your web app up and running?
-* What errors / problems did you encouter when deploying?
+Methods that can be used for research:
+
+- https://cmdmethods.nl/cards/stepping-stones/mood-board
+- http://styletil.es
