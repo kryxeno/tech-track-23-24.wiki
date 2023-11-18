@@ -14,4 +14,20 @@ Deze zijn dus compleet gekopieerd vanuit de d3 website, met een paar verandering
 
 Ik heb verder ook een bar chart zelf gemaakt. Ik heb met de resizeObserver api de chart responsive gemaakt en ik heb voor alle states unieke transities toegevoegd. Het heeft zeker geholpen om deze zelf te maken. Ik heb nu een stuk beter beeld van de library.
 
+De bar chart gebruikt al de live data opgehaald door de spacex api.
+
+Ik vind de typing van d3 alleen niet heel goed. Er zijn gewoon meerdere plekken waar de typing van d3 gewoon niet klopt zoals:
+
+```ts
+          .attr("x", (_, i) => xScale(x[i] as any) as any)
+```
+
+of
+
+```ts
+    .call(yAxis as any)
+```
+
+Ik moet hier de typing any maken (weghalen) omdat anders xScale een verkeerde type heeft, wat gewoon niet zou moeten.
+
 ![img](./images/bar.png)
