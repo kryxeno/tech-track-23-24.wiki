@@ -1,8 +1,36 @@
 # Week 1
 
-Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
+In deze week heb ik een aantal dingen gedaan.
 
-Methods that can be used for research:
+Ik heb de opdracht van het transformeren van de survey data gedaan.
+De keys van alle items hebben nu een correcte naam en de rare namen zijn omgetoverd tot mooie namen.
 
-- https://cmdmethods.nl/cards/stepping-stones/mood-board
-- http://styletil.es
+```ts
+export interface SurveyItem {
+  [key: string]: unknown;
+}
+
+export const parseSurveyData = (data: SurveyItem[]) => {
+  const surveyData = _.cloneDeep(data);
+  parseKeys(surveyData);
+  return surveyData;
+};
+
+const parseKeys = (data: SurveyItem[]) => {
+  data.map((item) => {
+    console.log(item);
+    Object.keys(item).forEach((key) => {
+      let newKey = key.replace(/ /g, '_').toLowerCase();
+
+      if (newKey.includes('wat_wilde_je')) newKey = 'droombaan';
+      if (newKey.includes('wat_was_je')) newKey = 'dag_2';
+
+      item[newKey] = item[key];
+      delete item[key];
+    });
+    return item;
+  });
+};
+
+export default parseSurveyData;
+```
