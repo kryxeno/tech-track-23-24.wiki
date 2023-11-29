@@ -10,3 +10,11 @@ Ik wil highlighten was de success rate is van de gekozen launch. Dit zijn dan zo
 Dit is het design die ik heb gemaakt voor de detailpagina.
 
 ![img](./images/detail_design.jpg)
+
+Na het uitwerken ziet het er op mijn website zo uit:
+
+![img](./images/detail_live.png)
+
+Ik heb een aantal aanpassingen gemaakt aan de format van de grafieken, omdat het niet helemaal logisch en/of haalbaar was.
+
+Voor de rest is het vrij goed gelukt.
