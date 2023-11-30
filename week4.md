@@ -24,4 +24,9 @@ Ik heb nu ook een beter idee over wat ik wil doen met de rest van de website. Al
 
 ## Artikel (vervanging voor de guest lecture)
 
-Artikel over iets?
+Van wat ik kan verzamelen ging de rijkswaterstaat lecture over het bedenken en opzetten van een datavisualisatie project. Ik zal dus proberen een artikel te vinden die vergelijkbare stof behandeld.
+
+Na een beetje te zoeken heb ik [deze website](https://mschermann.github.io/data_viz_reader/how-to-run-a-data-visualization-project.html) gevonden dat een soort van boek is over het starten van een datavisualisatie project. Perfecte kandidaad? Ik zal specifiek hoofdstuk 6.2 tot en met 6.4 behandelen.
+
+![img](./images/art2.jpeg)
+![img](./images/art1.jpeg)

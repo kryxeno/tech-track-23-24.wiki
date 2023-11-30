@@ -21,4 +21,6 @@ Voor de rest is het vrij goed gelukt.
 
 ## Artikel (vervanging voor de guest lecture)
 
-Artikel over deployment
+Ik kon niet echt iets vinden over deze guest lecture. Ik heb gekeken naar de wiki van medestudenten maar wederom zie ik niet echt in wat er verteld was, los van het feit dat svelte goed is voor visualisaties.
+
+Het enige wat ik daarover kon vinden m.b.t. artikelen waren advertenties van frameworks.

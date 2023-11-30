@@ -23,3 +23,7 @@
 ## Code
 
 - https://observablehq.com/@d3/area-chart/2?intent=fork (used this as a template)
+
+## Articles
+
+- https://mschermann.github.io/data_viz_reader/how-to-run-a-data-visualization-project.html

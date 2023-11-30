@@ -34,4 +34,20 @@ Ik moet hier de typing any maken (weghalen) omdat anders xScale een verkeerde ty
 
 ## Guest lecture (Robert)
 
-Lecture over d3 interactivity en animatie.
+Robert heeft het gehad over animatie en transitie van D3.
+
+Wat was voor mij waardevol?
+Je kan bijvoorbeeld met .on() een hover of click state aanwijzen.
+Ook had ik een beetje moeite met snappen hoe transities werken. De .join functie was daarvoor wel erg duidelijk. Deze heeft namelijk een enter, update en exit fase.
+
+```js
+.on('mouseover', (e, d) => ....)
+
+.join(
+    enter => enter.something(),
+    update => update.something(),
+    exit => exit.something(),
+)
+```
+
+Verder had ik hier de 3 states opgedeeld van mijn eigen bar chart, en dit werkt zeer goed.
