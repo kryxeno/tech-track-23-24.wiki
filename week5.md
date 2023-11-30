@@ -18,3 +18,7 @@ Na het uitwerken ziet het er op mijn website zo uit:
 Ik heb een aantal aanpassingen gemaakt aan de format van de grafieken, omdat het niet helemaal logisch en/of haalbaar was.
 
 Voor de rest is het vrij goed gelukt.
+
+## Artikel (vervanging voor de guest lecture)
+
+Artikel over deployment

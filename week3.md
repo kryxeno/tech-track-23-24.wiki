@@ -31,3 +31,7 @@ of
 Ik moet hier de typing any maken (weghalen) omdat anders xScale een verkeerde type heeft, wat gewoon niet zou moeten.
 
 ![img](./images/bar.png)
+
+## Guest lecture (Robert)
+
+Lecture over d3 interactivity en animatie.

@@ -21,3 +21,7 @@ De gebruiker kan over een raket heen hoveren. In dat geval lanceert de raket zic
 ![img](./images/timeline_hover.png)
 
 Ik heb nu ook een beter idee over wat ik wil doen met de rest van de website. Als de gebruiker niet een lancering geselecteerd heeft komt er een verhaaltje van dat jaar over de progressie van Spacex in dat jaar. Ik wou eerst ook een geodata aspect toevoegen waaring de locatie van de lanceringen worden laten zien, maar dit is allemaal in cape canaveral (wat dus een hele saaie visualisatie zou worden). Ik ga dit dus niet meer doen.
+
+## Artikel (vervanging voor de guest lecture)
+
+Artikel over iets?
