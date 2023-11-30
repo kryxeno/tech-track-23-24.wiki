@@ -16,7 +16,9 @@
 
 ## Additional information sources
 
-- Nothing yet
+- https://en.wikipedia.org/wiki/History_of_SpaceX
+- https://www.space.com/spacex-record-breaking-2021-year
+- https://www.space.com/spacex-celebrates-2022-61-launches
 
 ## Code
 
